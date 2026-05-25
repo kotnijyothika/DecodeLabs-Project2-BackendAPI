@@ -1,0 +1,15 @@
+### GET ALL STUDENTS
+GET http://localhost:3000/students
+
+### POST NEW STUDENT
+POST http://localhost:3000/students
+Content-Type: application/json
+
+{
+    "name": "Alice Johnson",
+    "age": 20,
+    "email": "alice@decodelabs.com"
+}
+
+### DELETE STUDENT
+DELETE http://localhost:3000/students/1
